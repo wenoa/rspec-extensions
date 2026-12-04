@@ -1,0 +1,10 @@
+require "rspec/core"
+require "rspec/expectations"
+
+require_relative "rspec_extensions/version"
+require_relative "rspec_extensions/configuration"
+require_relative "rspec_extensions/matchers/execute_in_less_than"
+require_relative "rspec_extensions/matchers/be_json_response_of"
+require_relative "rspec_extensions/matchers/be_json_satisfying"
+require_relative "rspec_extensions/matchers/be_uri_encoded_json_of"
+require_relative "rspec_extensions/matchers/pagination"

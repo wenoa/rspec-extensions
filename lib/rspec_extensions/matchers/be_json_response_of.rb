@@ -7,7 +7,7 @@ RSpec::Matchers.define(:be_json_response_of) { |expected|
     rescue StandardError
       actual.body
     end
-    @expected = JSON.parse(RspecMatchers.json_encoder.call(expected))
+    @expected = JSON.parse(RspecExtensions.json_encoder.call(expected))
     @actual == @expected
   }
 

@@ -1,14 +1,14 @@
-require_relative "lib/rspec_matchers/version"
+require_relative "lib/rspec_extensions/version"
 
 Gem::Specification.new { |spec|
-  spec.name = "rspec_matchers"
-  spec.version = RspecMatchers::VERSION
+  spec.name = "rspec_extensions"
+  spec.version = RspecExtensions::VERSION
   spec.authors = ["Wenoa Studio"]
   spec.email = ["desarrollo@wenoa.studio"]
 
-  spec.summary = "Reusable RSpec matchers by Wenoa."
+  spec.summary = "Reusable RSpec extensions by Wenoa."
   spec.description = spec.summary
-  spec.homepage = "https://github.com/wenoa/rspec-matchers"
+  spec.homepage = "https://github.com/wenoa/rspec-extensions"
   spec.license = "MIT"
   spec.required_ruby_version = ">= 3.4"
 

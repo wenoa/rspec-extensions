@@ -8,11 +8,11 @@ if ENV["COVERAGE"]
 end
 
 require "json"
-require_relative "../lib/rspec_matchers"
+require_relative "../lib/rspec_extensions"
 require_relative "support/fake_response"
 
 RSpec.configure { |config|
   config.before {
-    RspecMatchers.json_encoder = ->(object) { JSON.generate(object) }
+    RspecExtensions.json_encoder = ->(object) { JSON.generate(object) }
   }
 }

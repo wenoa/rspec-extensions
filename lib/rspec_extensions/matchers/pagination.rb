@@ -2,7 +2,7 @@ require "json"
 
 RSpec::Matchers.define(:be_a_page_with) { |*expected_items|
   match { |response|
-    @expected = JSON.parse(RspecMatchers.json_encoder.call(expected_items))
+    @expected = JSON.parse(RspecExtensions.json_encoder.call(expected_items))
     @actual = begin
       JSON.parse(response.body)
     rescue StandardError
@@ -37,6 +37,6 @@ RSpec::Matchers.define(:be_a_page_with) { |*expected_items|
 
   def valid_content?
     @actual == @expected &&
-      RspecMatchers.json_encoder.call(@actual) == RspecMatchers.json_encoder.call(@expected)
+      RspecExtensions.json_encoder.call(@actual) == RspecExtensions.json_encoder.call(@expected)
   end
 }
